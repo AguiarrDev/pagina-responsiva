@@ -82,3 +82,57 @@ h2{
 .learn-more:active {
     color:#7cbd7c ;
 }
+
+@media screen and (max-width: 450px){
+    *{
+        margin: 0;
+        padding: 0;
+        height: auto;
+    }
+
+    header{
+        /* ISSO QUE FEZ O BOTÃO MUDAR DE LADO */
+        display: flex;
+        justify-content: flex-end;
+        padding: 10px 20px;
+    }
+    .link-nav{
+        display: none;
+    }
+  
+
+    img{
+        order: 2; /* Joga a imagem para baixo */
+        width: 80%;
+        max-width: 300px;
+        display: block;
+        margin-top: 20px auto;   
+        margin-left: 0;                                                                                                                                                                                                                                                                                ;
+    }
+
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    section{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    h1{
+        font-size: 35px;
+        margin: 25px 20px;
+    }
+
+    h2{
+        margin: 20px 45px;
+    }
+
+
+}
